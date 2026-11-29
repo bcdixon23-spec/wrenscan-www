@@ -377,6 +377,8 @@ body.has-promo{padding-bottom:48px}
 .maclist>div{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.012))}
 .maclist b{font-weight:600;font-size:16px}
 .maclist span{color:var(--muted);font-size:14.5px;line-height:1.5}
+.maclist span.pre{margin-bottom:12px}
+.maclist .btn{margin-top:auto;align-self:flex-start}
 .maclist>.plus{grid-column:span 2;border-color:rgba(77,139,255,.45);background:radial-gradient(420px 140px at 0% 0%,rgba(77,139,255,.2),transparent 70%),var(--panel)}
 .maclist>.plus b{color:#fff}.maclist>.plus span{color:var(--soft)}
 

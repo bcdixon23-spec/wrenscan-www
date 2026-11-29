@@ -303,7 +303,8 @@ footer li a:hover{color:#fff}
 .promo b{font-weight:700}.promo code{padding:2px 8px;border-radius:6px;background:rgba(255,255,255,.18);font:700 14px ui-monospace,Consolas,monospace}
 .promo a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 body.has-promo{padding-bottom:48px}
-@media (max-width:620px){.promo{font-size:13.5px;padding:9px 12px}body.has-promo{padding-bottom:64px}}
+@media (max-width:1180px){body.has-promo{padding-bottom:96px}}
+@media (max-width:620px){.promo{font-size:13.5px;padding:9px 12px}body.has-promo{padding-bottom:104px}}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.float{animation:none}html{scroll-behavior:auto}}

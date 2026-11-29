@@ -117,7 +117,9 @@
   });
 
   // Cyber Monday bar: gone after Monday 30 November 2026 (US Eastern evening)
-  var promo=$('promo'); if(promo && Date.now() > Date.parse(promo.getAttribute('data-until'))){ promo.parentNode.removeChild(promo); document.body.classList.remove('has-promo'); }
+  // The Buy buttons carry the promo code while the bar is up; when the bar goes, the code comes off them too.
+  var promo=$('promo'); if(promo && Date.now() > Date.parse(promo.getAttribute('data-until'))){ promo.parentNode.removeChild(promo); document.body.classList.remove('has-promo');
+    all('a[href^="https://buy.polar.sh/"]').forEach(function(a){ a.setAttribute('href', a.getAttribute('href').split('?')[0]); }); }
 
   // copy buttons on code blocks (blog)
   all('.code').forEach(function(box){ if(!navigator.clipboard) return; var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';

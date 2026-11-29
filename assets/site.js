@@ -91,7 +91,7 @@
 
   // sign-up forms: saved into the site's Wix forms through Wix's public (visitor) API
   var WIX={client:'2b377b86-ebf4-4ac8-9856-cd52044bb4ce', forms:{
-    founders:{id:'db83ea2d-4c87-477f-98b1-a9a2e75ce917', field:'form_field_949c', ok:"You're on the list. We'll email you when paid plans open."},
+    founders:{id:'db83ea2d-4c87-477f-98b1-a9a2e75ce917', field:'form_field_949c', ok:"You're on the list. We'll email you your founding-member code."},
     mac:{id:'72fd27c8-3749-4f44-84fc-c366f3091e1a', field:'form_field_6163', ok:"You're on the Mac list. We'll email you when the beta is ready."}
   }};
   function send(cfg, email){
@@ -115,6 +115,9 @@
         .then(function(){ btn.disabled=false; btn.textContent=label; });
     });
   });
+
+  // Cyber Monday bar: gone after Monday 30 November 2026 (US Eastern evening)
+  var promo=$('promo'); if(promo && Date.now() > Date.parse(promo.getAttribute('data-until'))){ promo.parentNode.removeChild(promo); document.body.classList.remove('has-promo'); }
 
   // copy buttons on code blocks (blog)
   all('.code').forEach(function(box){ if(!navigator.clipboard) return; var b=document.createElement('button'); b.type='button'; b.className='copy'; b.textContent='Copy';

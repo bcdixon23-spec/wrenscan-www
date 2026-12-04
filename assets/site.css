@@ -220,7 +220,18 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .verdict{grid-column:1/-1;padding-top:16px;border-top:1px solid var(--line);font-size:16px;color:var(--soft)}
 .verdict b{color:#fff}
 .sub{margin:0 0 20px;font:700 14px/1 var(--body);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.sub a{margin-left:12px;font-weight:600;letter-spacing:0;text-transform:none;color:#7DD3FC;text-decoration:underline;text-underline-offset:3px}
 .plans2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-bottom:56px}
+.rec{align-self:flex-start;margin-bottom:14px;padding:5px 10px;border-radius:999px;background:var(--cyan);color:#07101F;font:700 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase}
+.cmp{margin-top:28px}
+.cmp table{width:100%;min-width:780px;border-collapse:collapse;font-size:15px;line-height:1.45}
+.cmp th,.cmp td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmp thead th{background:rgba(77,139,255,.16);color:#fff;font-weight:600;white-space:nowrap}
+.cmp tbody th{font-weight:500;color:var(--soft)}
+.cmp td.no{color:var(--muted)}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}
+.fine{margin-top:16px;font-size:14.5px;line-height:1.55;color:var(--muted)}
+.fine a{color:#7DD3FC;text-decoration:underline;text-underline-offset:3px}
 .plans4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .plan{position:relative;display:flex;flex-direction:column;padding:30px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));transition:box-shadow .3s,border-color .3s}
 .plan.hot{border-color:transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,linear-gradient(140deg,#4D8BFF,#3EE0FF 55%,rgba(77,139,255,.2)) border-box}
@@ -440,6 +451,9 @@ kbd{font:600 12px var(--body);padding:2px 7px;border:1px solid var(--line2);bord
 .prose pre code{padding:0;background:none;font-size:15px;line-height:1.6;white-space:pre}
 .copy{height:30px;padding:0 12px;border:1px solid var(--line2);border-radius:8px;background:#131A2C;color:var(--soft);font:600 12.5px var(--body);letter-spacing:0;text-transform:none;cursor:pointer}
 .copy:hover{border-color:var(--brand);color:#fff}
+.pfig{margin:32px 0}
+.pfig img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line2)}
+.pfig figcaption{margin-top:10px;font-size:14.5px;line-height:1.5;color:var(--muted);text-align:center}
 .tablewrap{overflow-x:auto;border:1px solid var(--line2);border-radius:14px}
 .prose table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.5;min-width:560px}
 .prose th,.prose td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}

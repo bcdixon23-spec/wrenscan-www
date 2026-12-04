@@ -2,7 +2,7 @@
 
 > Wrenscan is a security scanner for home and small-business networks, for Windows 10 and 11. It finds every device on the network, runs 118 plain-English security checks, ranks each problem by real-world danger, explains what is wrong and how to fix it, and can fix 60 problems on the PC in one click, with undo.
 
-Made by Wrenscan LLC. Support: support@wrenscan.com
+Made by Wrenscan LLC, founded by Bryce Dixon. Support: support@wrenscan.com
 
 ## Facts
 
@@ -21,6 +21,7 @@ Made by Wrenscan LLC. Support: support@wrenscan.com
 - [Home](https://www.wrenscan.com/): what Wrenscan does, the 118 checks, pricing, questions and answers
 - [Wrenscan for business](https://www.wrenscan.com/business/): what small offices and IT get, and the business plans
 - [Wrenscan for Mac](https://www.wrenscan.com/mac/): the planned free Mac beta and its waiting list
+- [About](https://www.wrenscan.com/about/): who makes Wrenscan and what it promises
 - [Download](https://downloads.wrenscan.com/download.html): the Windows installer, install steps and the file's SHA-256
 - [Blog](https://www.wrenscan.com/blog/): plain-English security guides
 - [Privacy](https://downloads.wrenscan.com/privacy.html), [Refunds](https://downloads.wrenscan.com/refund-policy.html), [Licence agreement](https://downloads.wrenscan.com/eula.html)

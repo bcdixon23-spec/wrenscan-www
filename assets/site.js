@@ -101,15 +101,34 @@
         return fetch('https://www.wixapis.com/form-submission-service/v4/submissions', {method:'POST', headers:{'Content-Type':'application/json','Authorization':t.access_token}, body:JSON.stringify({submission:{formId:cfg.id, submissions:sub}})}); })
       .then(function(r){ if(!r.ok) throw new Error('submit'); });
   }
+  // Bot checks for the sign-up forms. They run in the visitor's browser and keep nothing: no cookie, no storage,
+  // nothing extra sent anywhere. They stop simple form bots. A script that talks to Wix directly never runs
+  // them: Wix's own spam filter (both forms are set to its highest level) is the layer behind these.
+  //   trap  - the hidden "comment" box, which people never see. A bot that fills every box fills it.
+  //   fast  - sent sooner after the page opened than a person could manage.
+  //   often - more sign-ups from one page view than a person would make.
+  // trap and fast never turn anyone away for good. They ask for the button to be pressed again, so a person
+  // whose browser filled the hidden box, or who was simply quick, gets through on the next press.
+  var GUARD={minMs:2000, max:3, perMs:600000}, born=Date.now();
+  function guard(f){ var sent=[];
+    return { check:function(){ var now=Date.now(), trap=f.querySelector('input[name=comment]');
+        if(trap && trap.value){ trap.value=''; return 'trap'; }
+        if(now-born<GUARD.minMs) return 'fast';
+        sent=sent.filter(function(t){ return now-t<GUARD.perMs; });
+        return sent.length>=GUARD.max ? 'often' : ''; },
+      count:function(){ sent.push(Date.now()); } };
+  }
   all('form[data-form]').forEach(function(f){
-    var cfg=WIX.forms[f.getAttribute('data-form')], input=f.querySelector('input[type=email]'), btn=f.querySelector('button'), note=document.createElement('p');
+    var cfg=WIX.forms[f.getAttribute('data-form')], input=f.querySelector('input[type=email]'), btn=f.querySelector('button'), note=document.createElement('p'), g=guard(f);
     note.className='fmsg'; note.setAttribute('role','status'); f.parentNode.insertBefore(note, f.nextSibling);
     f.addEventListener('submit', function(e){ e.preventDefault();
-      var email=input.value.trim(), trap=f.querySelector('input[name=company]');
+      var email=input.value.trim(), stop;
       if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ note.textContent='Please enter a valid email address.'; note.className='fmsg bad'; input.focus(); return; }
-      if(trap && trap.value){ note.textContent=cfg.ok; note.className='fmsg good'; f.reset(); return; }
+      stop=g.check();
+      if(stop==='often'){ note.innerHTML='That is a lot of sign-ups from one page. Please wait a few minutes, or email <a href="mailto:support@wrenscan.com">support@wrenscan.com</a> and we will add you.'; note.className='fmsg bad'; return; }
+      if(stop){ note.textContent='Almost there. Please press the button again.'; note.className='fmsg'; return; }
       if(!WIX.client){ note.textContent='Preview page: this form is not connected yet, so nothing was sent.'; note.className='fmsg bad'; return; }
-      var label=btn.textContent; btn.disabled=true; btn.textContent='Sending...';
+      var label=btn.textContent; btn.disabled=true; btn.textContent='Sending...'; g.count();
       send(cfg, email).then(function(){ note.textContent=cfg.ok; note.className='fmsg good'; f.reset(); })
         .catch(function(){ note.innerHTML='Sorry, that did not go through. Please email <a href="mailto:support@wrenscan.com">support@wrenscan.com</a> and we will add you.'; note.className='fmsg bad'; })
         .then(function(){ btn.disabled=false; btn.textContent=label; });

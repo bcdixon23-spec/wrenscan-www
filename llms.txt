@@ -8,8 +8,8 @@ Made by Wrenscan LLC, founded by Bryce Dixon. Support: support@wrenscan.com
 
 - Platform: Windows 10 and 11. A free Mac beta is planned; the waiting list is at https://www.wrenscan.com/mac/
 - Free: up to 15 devices per scan and 15 scans a month, for home or business. No time limit, no account.
-- Home Plus: $49 a year. Every device, unlimited scans, scheduled scans, alerts and network watch, on up to 3 computers. 14-day free trial from inside the app, no card.
-- Business 50: $590 a year, up to 50 devices per scan, 5 computers. Business 250: $1,790 a year, up to 250 devices per scan, 10 computers. Business 500+: $2,990 a year, every device, 25 computers. Business plans add the Microsoft 365 check, checks of other Windows PCs, users and roles, a CIS Controls report and risk acceptance.
+- Home Plus: $29 a year. Every device, unlimited scans, scheduled scans, alerts and network watch, on up to 5 computers. 14-day free trial from inside the app, no card.
+- Business 50: $290 a year, up to 50 devices per scan, 10 computers. Business 250: $790 a year, up to 250 devices per scan, 25 computers. Business 500+: $1,490 a year, every device, 50 computers. Business plans add the Microsoft 365 check, checks of other Windows PCs, users and roles, a CIS Controls report and risk acceptance.
 - Problems are ranked using CISA's list of flaws used in real attacks (KEV) and EPSS scores.
 - Every scan gets a grade from A to F and a score out of 100.
 - Scan results stay on the PC that ran the scan and are never sent to Wrenscan. Wrenscan never runs exploits and never tries passwords against devices.

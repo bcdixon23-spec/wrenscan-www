@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espressif device on my network: what is it?</title>
+<meta name="description" content="Espressif, Tuya, Murata or AzureWave in your Wi-Fi list? They&#x27;re usually chip makers, not intruders. What each one tends to be, and how to check.">
+<link rel="canonical" href="https://www.wrenscan.com/post/espressif-device-on-my-network/">
+<meta name="theme-color" content="#070A12">
+<link rel="icon" href="/img/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Wrenscan">
+<meta property="og:title" content="Espressif device on my network: what is it?">
+<meta property="og:description" content="Espressif, Tuya, Murata or AzureWave in your Wi-Fi list? They&#x27;re usually chip makers, not intruders. What each one tends to be, and how to check.">
+<meta property="og:url" content="https://www.wrenscan.com/post/espressif-device-on-my-network/">
+<meta property="og:image" content="https://downloads.wrenscan.com/media/wrenscan-grade-card-demo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="NHtf7_Xchs2q6kfM6JXQihhtO17kkVJVDk80CTowZdQ">
+<meta name="msvalidate.01" content="4A16E89AE0FC15107EBB53EFB575E0BF">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://www.wrenscan.com/#org", "name": "Wrenscan", "legalName": "Wrenscan LLC", "url": "https://www.wrenscan.com/", "logo": "https://www.wrenscan.com/img/icon-512.png", "email": "support@wrenscan.com", "sameAs": ["https://www.youtube.com/@Wrenscan", "https://alternativeto.net/software/wrenscan/about/"], "founder": {"@type": "Person", "@id": "https://www.wrenscan.com/about/#founder", "name": "Bryce Dixon", "url": "https://www.wrenscan.com/about/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What is an Espressif device on my network? Unfamiliar Wi-Fi names, decoded", "description": "Espressif, Tuya, Murata or AzureWave in your Wi-Fi list? They're usually chip makers, not intruders. What each one tends to be, and how to check.", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "mainEntityOfPage": "https://www.wrenscan.com/post/espressif-device-on-my-network/", "image": "https://www.wrenscan.com/img/devices.webp", "author": {"@type": "Person", "@id": "https://www.wrenscan.com/about/#founder", "name": "Bryce Dixon", "jobTitle": "Founder", "url": "https://www.wrenscan.com/about/", "worksFor": {"@id": "https://www.wrenscan.com/#org"}, "sameAs": ["https://www.producthunt.com/@brycedixon"]}, "publisher": {"@type": "Organization", "@id": "https://www.wrenscan.com/#org", "name": "Wrenscan", "url": "https://www.wrenscan.com/", "logo": {"@type": "ImageObject", "url": "https://www.wrenscan.com/img/icon-512.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Blog", "item": "https://www.wrenscan.com/blog/"}, {"@type": "ListItem", "position": 2, "name": "What is an Espressif device on my network? Unfamiliar Wi-Fi names, decoded"}]}</script>
+<script type="module">
+import { analytics } from '/vendor/heycatch-sdk-0.8.5.js';
+const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+analytics.init({
+  projectKey: 'hck_pk_XyLrp9EKGxVcMy699mvwB-0jCX9Uz6_h',
+  site: 'landing',
+  requestBatching: false,
+  collectIp: false,
+  respectDnt: true,
+  optOutCapturingByDefault: navigator.globalPrivacyControl === true,
+  ...(tz.indexOf('Europe/') === 0 ? { persistence: 'memory' } : { cookieExpirationDays: 90 }),
+  install: { framework: 'web', agent: 'claude-code' },
+});
+</script>
+</head>
+<body class="has-promo">
+<div class="promo" id="promo" data-until="2027-01-02T04:00:00Z"><span><b>Christmas special:</b> 15% off your first year of any paid plan through 1 January. Code <code>XMAS15</code> is added for you at checkout.</span><a href="https://buy.polar.sh/polar_cl_XfShrhlYfssRglU4dy0922CnG4BF7Ea4EZxCx1d3uNa?discount_code=XMAS15">Get Home Plus for $41.65</a></div>
+<a class="skip" href="#top">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Wrenscan home"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="22" cy="16" r="3.4" fill="#4D8BFF"/><path d="M17.5 8.2a9 9 0 0 0 0 15.6" stroke="#4D8BFF" stroke-width="3" stroke-linecap="round"/><path d="M12.4 3.9a14.5 14.5 0 0 0 0 24.2" stroke="#4D8BFF" stroke-width="3" stroke-linecap="round" opacity=".55"/></svg>wrenscan</a>
+    <ul class="menu" id="menu">
+      <li><button type="button" aria-haspopup="true">Product <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ul class="drop">
+          <li><a href="/#grade"><b>Security grade</b><span>An A to F grade for every scan</span></a></li>
+          <li><a href="/#how"><b>How it works</b><span>Find, check, rank, explain, fix</span></a></li>
+          <li><a href="/#demo"><b>See it in action</b><span>A 42-second demo and real screens</span></a></li>
+          <li><a href="/#checks"><b>118 checks</b><span>Everything Wrenscan looks for</span></a></li>
+          <li><a href="/#privacy"><b>Your data</b><span>What stays on your PC</span></a></li>
+          <li><a href="https://downloads.wrenscan.com/email-check.html"><b>Free email spoofing check</b><span>SPF and DMARC, in your browser</span></a></li>
+        </ul>
+      </li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/mac/">Mac</a></li>
+      <li><button type="button" aria-haspopup="true">Blog <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ul class="drop">
+          <li><a href="/post/what-is-upnp/"><b>What is UPnP?</b><span>Guide</span></a></li>
+          <li><a href="/post/espressif-device-on-my-network/"><b>What is an Espressif device?</b><span>Guide</span></a></li>
+          <li><a href="/post/when-to-replace-your-router/"><b>When to replace your router</b><span>Guide</span></a></li>
+          <li><a href="/post/is-my-router-on-the-fbi-list/"><b>Is your router on the FBI&#x27;s list?</b><span>Guide</span></a></li>
+          <li><a href="/blog/"><b>All posts</b><span>Plain-English security guides</span></a></li>
+        </ul>
+      </li>
+      <li><button type="button" aria-haspopup="true">Help <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ul class="drop">
+          <li><a href="/#faq"><b>Questions and answers</b><span>Price, safety, privacy, Mac</span></a></li>
+          <li><a href="/about/"><b>About Wrenscan</b><span>Who makes it, and what it promises</span></a></li>
+          <li><a href="https://downloads.wrenscan.com/download.html"><b>Download and install</b><span>Step by step, with the file's fingerprint</span></a></li>
+          <li><a href="mailto:support@wrenscan.com"><b>Email support</b><span>support@wrenscan.com</span></a></li>
+        </ul>
+      </li>
+    </ul>
+    <div class="nav-right">
+      <button class="searchbtn" type="button" id="openSearch" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><kbd>/</kbd></button>
+      <a class="btn btn-primary btn-sm" href="https://downloads.wrenscan.com/download.html">Download</a>
+      <button class="burger" type="button" id="burger" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="top">
+<div id="progress"></div>
+<article class="post"><div class="wrap narrow"><nav class="crumbs"><a href="/blog/">Blog</a><span>/</span>Guide</nav><h1>What is an Espressif device on my network? Unfamiliar Wi-Fi names, decoded</h1><p class="pmeta">By <a href="/about/">Bryce Dixon</a> &middot; 26 December 2026 &middot; 4 min read</p><div class="prose">
+<p><strong>The short answer:</strong> Espressif makes the Wi-Fi chip inside many smart-home gadgets. An "Espressif" device on your network is most likely a smart plug, bulb, switch, camera or sensor you already own. It's rarely an intruder, but it takes five minutes to be sure.</p>
+<figure class="pfig"><img src="/img/devices.webp" width="1800" height="1228" alt="Wrenscan list of every device on the network, with maker and type" loading="lazy"><figcaption>Wrenscan&#x27;s device list: every device on the network, with its maker and type.</figcaption></figure>
+<h2 id="why-your-router-shows-a-name-you-never-bought">Why your router shows a name you never bought</h2>
+<p>Every network device has a <strong>MAC address</strong>, such as <code>24:0a:c4:12:34:56</code>. The first half is registered to a company, and your router looks that company up. But the company is often whoever made the <em>Wi-Fi chip or module</em>, not the brand on the box. So a smart plug from one brand and a light bulb from another can both appear as "Espressif".</p>
+<h2 id="what-the-common-names-usually-are">What the common names usually are</h2>
+<div class="tablewrap"><table><thead><tr><th>Name in the list</th><th>Who they are</th><th>What it often turns out to be</th></tr></thead><tbody><tr><th><strong>Espressif</strong> (or <code>ESP_</code> and some letters)</th><td>Maker of the ESP32 and ESP8266 Wi-Fi chips</td><td>Smart plugs, bulbs, switches, cameras, sensors, hobby projects</td></tr><tr><th><strong>Tuya</strong></th><td>A smart-home platform used by many smaller brands</td><td>Plugs, bulbs, light strips and other app-controlled gadgets</td></tr><tr><th><strong>Murata Manufacturing</strong></th><td>Maker of wireless modules</td><td>Phones, TVs and smart-home devices</td></tr><tr><th><strong>AzureWave</strong></th><td>Maker of Wi-Fi and Bluetooth modules</td><td>Often a laptop, sometimes a smart device</td></tr><tr><th><strong>Hon Hai Precision</strong></th><td>The company better known as Foxconn, which builds products for other brands</td><td>PCs, games consoles, printers</td></tr><tr><th><strong>Unknown</strong>, or no maker</th><td>Often a private address (see below)</td><td>Usually a phone, tablet or laptop</td></tr></tbody></table></div>
+<p>These are likely answers, not proof. The maker's name narrows the search; the steps below settle it.</p>
+<h2 id="how-to-work-out-which-device-it-is">How to work out which device it is</h2>
+<ol><li><strong>Think about what's new.</strong> Did you add a plug, bulb, camera or doorbell shortly before the name appeared?</li><li><strong>Compare MAC addresses.</strong> Many smart-home apps show one under <strong>Device information</strong> or <strong>Device settings</strong>. If it matches the one in your router's list, you're done.</li><li><strong>Unplug and look again.</strong> Switch off one suspect, wait a few minutes, then refresh the router's list. Some routers keep showing devices that have left, so look for "offline" as well as a missing entry.</li><li><strong>Name it.</strong> Most routers let you rename a device. Call it "Kitchen plug" and you won't have to do this again.</li></ol>
+<h2 id="when-there-s-no-maker-at-all">When there's no maker at all</h2>
+<p>Look at the <strong>second character</strong> of the MAC address. If it's <code>2</code>, <code>6</code>, <code>A</code> or <code>E</code> (as in <code>d6:3f:…</code>), the address was made up by the device rather than assigned by a manufacturer. Phones, tablets and many laptops do this on purpose, so that networks can't track them, and it's why no maker is shown.</p>
+<p>To match one up, open the Wi-Fi details on your own phone or tablet and compare the address shown there.</p>
+<h2 id="is-an-espressif-device-dangerous">Is an Espressif device dangerous?</h2>
+<p>The chip itself isn't a warning sign: it's in a huge range of ordinary products. The real question is whether the gadget around it is looked after. Three habits cover most of the risk:</p>
+<ul><li><strong>Update it</strong> in its app, and turn on automatic updates if there's a setting for them.</li><li><strong>Put smart gadgets on a guest network</strong>, so that a cheap plug can't reach your laptop.</li><li><strong>Don't let it open ports to the internet.</strong> See <a href="https://www.wrenscan.com/post/what-is-upnp/">what UPnP is, and whether to turn it off</a>.</li></ul>
+<h2 id="what-if-it-still-isn-t-yours">What if it still isn't yours?</h2>
+<p>If you've checked everything and one entry is still a mystery, block it in your router's settings and see what stops working. If nothing does, change your Wi-Fi password and reconnect only the devices you know. Here's <a href="https://www.wrenscan.com/post/see-every-device-on-your-wifi/">how to remove someone from your Wi-Fi</a> properly.</p>
+<h2 id="let-a-scanner-do-the-detective-work">Let a scanner do the detective work</h2>
+<p><a href="https://wrenscan.com">Wrenscan</a>, which we make, lists the devices on your network, looks up each maker, and combines that with the names and services a device announces to make a best guess at what it is. Then it checks each one for security problems and explains them in plain English. It's free for up to 15 devices and 15 scans a month.</p>
+<p><em><a href="https://downloads.wrenscan.com/download.html">Download Wrenscan for Windows</a>. Only scan networks you own or have permission to test.</em></p>
+</div>
+<aside class="postcta">
+  <div><h2>Find out what's on your network tonight</h2><p>Wrenscan is free for up to 15 devices and 15 scans a month. No account, and your results stay on your PC.</p></div>
+  <a class="btn btn-primary" href="https://downloads.wrenscan.com/download.html">Download for Windows</a>
+</aside>
+</div></article>
+<section class="sec alt"><div class="wrap"><div class="head"><span class="eyebrow">Keep reading</span><h2>More guides</h2></div><div class="posts"><a class="pcard rv" href="/post/when-to-replace-your-router/"><span class="pimg"><img src="/img/summary.webp" width="1800" height="1254" alt="Wrenscan dashboard showing a network scan: a B security grade, 14 devices and security problems ranked by urgency" loading="lazy"></span><span class="pbody"><span class="k">Guide</span><h3>When to replace your router, and what to look for in the next one</h3><p>How to tell if your router still gets security updates, what you can fix for free, and which makers publish an update end date before you buy.</p><span class="pmeta">26 December 2026 &middot; 4 min read</span></span></a><a class="pcard rv" href="/post/is-my-router-on-the-fbi-list/"><span class="pimg"><img src="/img/devices.webp" width="1800" height="1228" alt="Wrenscan list of every device on the network, with maker and type" loading="lazy"></span><span class="pbody"><span class="k">Guide</span><h3>Is your router on the FBI&#x27;s list? The 20 models criminals hijack most</h3><p>In March 2026 the FBI named the 20 router and camera models most often taken over and rented out to criminals. Here is the list, how to find your own model, and what to do if it&#x27;s on there.</p><span class="pmeta">26 November 2026 &middot; 4 min read</span></span></a><a class="pcard rv" href="/post/fake-captcha-paste-command-scam/"><span class="pimg"><img src="/img/explained.webp" width="1800" height="802" alt="Wrenscan explaining a security problem in plain English, with how to fix it" loading="lazy"></span><span class="pbody"><span class="k">Guide</span><h3>The fake CAPTCHA that asks you to paste a command: how to check if it got you</h3><p>A fake &quot;verify you&#x27;re human&quot; page asks you to press Windows+R, paste and press Enter. Here&#x27;s what that command does, how to check your PC for traces of it in two minutes, and what to do if you find one.</p><span class="pmeta">26 November 2026 &middot; 4 min read</span></span></a></div></div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a class="logo" href="/"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="22" cy="16" r="3.4" fill="#4D8BFF"/><path d="M17.5 8.2a9 9 0 0 0 0 15.6" stroke="#4D8BFF" stroke-width="3" stroke-linecap="round"/><path d="M12.4 3.9a14.5 14.5 0 0 0 0 24.2" stroke="#4D8BFF" stroke-width="3" stroke-linecap="round" opacity=".55"/></svg>wrenscan</a><p class="blurb">A security scanner for your home or small-business network that explains every problem in plain English and fixes many in one click.</p><a class="altto" href="https://alternativeto.net/software/wrenscan/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="/img/alternativeto-badge.svg" alt="Wrenscan is listed on AlternativeTo" width="183" height="62" loading="lazy"></a></div>
+      <div><h4>Product</h4><ul><li><a href="/#grade">Security grade</a></li><li><a href="/#how">How it works</a></li><li><a href="/#checks">118 checks</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/business/">For business</a></li><li><a href="/mac/">Wrenscan for Mac</a></li><li><a href="https://downloads.wrenscan.com/download.html">Download</a></li></ul></div>
+      <div><h4>Guides</h4><ul><li><a href="https://downloads.wrenscan.com/email-check.html">Free email spoofing check</a></li><li><a href="/post/what-is-upnp/">What is UPnP?</a></li><li><a href="/post/espressif-device-on-my-network/">What is an Espressif device?</a></li><li><a href="/post/when-to-replace-your-router/">When to replace your router</a></li><li><a href="/post/is-my-router-on-the-fbi-list/">Is your router on the FBI&#x27;s list?</a></li><li><a href="/post/fake-captcha-paste-command-scam/">The fake CAPTCHA scam</a></li><li><a href="/blog/">All posts</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="/about/">About</a></li><li><a href="mailto:support@wrenscan.com">support@wrenscan.com</a></li><li><a href="https://downloads.wrenscan.com/eula.html">Licence agreement</a></li><li><a href="https://downloads.wrenscan.com/privacy.html">Privacy</a></li><li><a href="https://downloads.wrenscan.com/refund-policy.html">Refunds</a></li><li><a href="https://downloads.wrenscan.com/terms.html">Website terms</a></li></ul></div>
+    </div>
+    <div class="legal"><span>&copy; 2026 Wrenscan LLC</span><span>Only scan networks you own or have permission to test.</span></div>
+  </div>
+</footer>
+
+<div class="sx" id="sx" role="dialog" aria-modal="true" aria-label="Search Wrenscan">
+  <div class="sbox">
+    <div class="sin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="sq" type="search" placeholder="Search: router, pricing, Mac, ransomware..." autocomplete="off" aria-controls="sres"><kbd>Esc</kbd></div>
+    <div class="sres" id="sres" role="listbox"></div>
+  </div>
+</div>
+<script src="/assets/site.js" defer></script>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1a9c2e21548d4f2fa8f3752619f458ed"}'></script>
+</body>
+</html>

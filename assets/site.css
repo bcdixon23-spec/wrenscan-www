@@ -490,3 +490,6 @@ kbd{font:600 12px var(--body);padding:2px 7px;border:1px solid var(--line2);bord
   .prose h2{font-size:24px}
   .pagehead{padding:124px 0 48px}
 }
+.postcta p a,.after a{color:#8FB6FF;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:1000px){.getlist{grid-template-columns:1fr}}
+.machero .grad{padding-bottom:.1em;margin-bottom:-.1em}

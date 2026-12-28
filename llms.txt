@@ -28,6 +28,7 @@ Made by Wrenscan LLC, founded by Bryce Dixon. Support: support@wrenscan.com
 
 ## Guides
 
+- [How to see all the Wi-Fi networks you've connected to (and forget the risky ones)](https://www.wrenscan.com/post/see-wifi-networks-youve-connected-to/): Your phone and PC remember every Wi-Fi network you've joined. Here's where to find the list on Windows, iPhone, Mac and Android, and which networks to delete.
 - [What is UPnP, and should you turn it off on your router?](https://www.wrenscan.com/post/what-is-upnp/): UPnP lets devices open ports on your router without asking you. Here's what it does, what stops working if you turn it off, and how to do it.
 - [What is an Espressif device on my network? Unfamiliar Wi-Fi names, decoded](https://www.wrenscan.com/post/espressif-device-on-my-network/): Espressif, Tuya, Murata, AzureWave: strange names in your router's device list are usually chip makers, not intruders. Here's what each one tends to be, and how to check.
 - [When to replace your router, and what to look for in the next one](https://www.wrenscan.com/post/when-to-replace-your-router/): How to tell if your router still gets security updates, what you can fix for free, and which makers publish an update end date before you buy.

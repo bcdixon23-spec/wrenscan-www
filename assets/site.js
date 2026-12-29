@@ -78,8 +78,8 @@
       out.textContent=label; dev.style.setProperty('--v', (dev.value/dev.max*100)+'%');
       if(!biz){ if(n<=15){ id='plan-free'; msg='<b>Free covers you.</b> It checks up to 15 devices per scan, forever. Home Plus adds scheduled scans and alerts.'; }
         else { id='plan-plus'; msg='<b>Home Plus fits.</b> Free shows the first 15 devices; Home Plus checks all '+label+' for $29 a year, with a 14-day free trial.'; } }
-      else if(n<=50){ id='plan-b50'; msg='<b>Business 50 fits.</b> Up to 50 devices per scan on 10 computers, with the Microsoft 365 check.'+(n<=15?' You can start on Free, which covers 15 devices per scan.':''); }
-      else if(n<=250){ id='plan-b250'; msg='<b>Business 250 fits.</b> Up to 250 devices per scan on 25 computers, with every Business feature.'; }
+      else if(n<=60){ id='plan-b50'; msg='<b>Business 50 fits.</b> Up to 60 devices per scan on 10 computers, with the Microsoft 365 check.'+(n<=15?' You can start on Free, which covers 15 devices per scan.':''); }
+      else if(n<=300){ id='plan-b250'; msg='<b>Business 250 fits.</b> Up to 300 devices per scan on 25 computers, with every Business feature.'; }
       else { id='plan-b500'; msg='<b>Business 500+ fits.</b> Every device on your network, on up to 50 computers.'; }
       verdict.innerHTML=msg; all('.plan').forEach(function(p){ p.classList.toggle('pick', p.id===id); });
     };

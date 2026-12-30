@@ -21,7 +21,7 @@ Made by Wrenscan LLC, founded by Bryce Dixon. Support: support@wrenscan.com
 - [Home](https://www.wrenscan.com/): what Wrenscan does, the 118 checks, pricing, questions and answers
 - [Wrenscan for business](https://www.wrenscan.com/business/): what small offices and IT get, and the business plans
 - [Wrenscan for Mac](https://www.wrenscan.com/mac/): the planned free Mac beta and its waiting list
-- [Free home network security checklist](https://www.wrenscan.com/checklist/): 20 printable checks and a free 30-day Home Plus key for people who join the monthly email
+- [Free home network security checklist](https://www.wrenscan.com/checklist/): 20 printable checks, no sign-up, and a free 30-day Home Plus key
 - [About](https://www.wrenscan.com/about/): who makes Wrenscan and what it promises
 - [Download](https://downloads.wrenscan.com/download.html): the Windows installer, install steps and the file's SHA-256
 - [Blog](https://www.wrenscan.com/blog/): plain-English security guides

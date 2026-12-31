@@ -8,12 +8,12 @@ Made by Wrenscan LLC, founded by Bryce Dixon. Support: support@wrenscan.com
 
 - Platform: Windows 10 and 11. A free Mac beta is planned; the waiting list is at https://www.wrenscan.com/mac/
 - Free: up to 15 devices, each checked once a day by itself, for home or business. No time limit, no account.
-- Home Plus: $29 a year. Every device, checked every hour while the dashboard is open, scheduled scans, alerts, network watch, checks of your other Windows PCs and separate sign-ins, on up to 5 computers. 14-day free trial from inside the app, no card.
+- Home Plus: $29 a year. Every device, checked every hour while the dashboard is open, scheduled scans, alerts, network watch, a scam-site and pop-up ad blocker, checks of your other Windows PCs and separate sign-ins, on up to 5 computers. 14-day free trial from inside the app, no card.
 - Business 50: $290 a year, up to 60 devices per scan, 10 computers. Business 250: $790 a year, up to 300 devices per scan, 25 computers. Business 500+: $1,490 a year, every device, 50 computers. Business plans include everything in Home Plus and add the Microsoft 365 check, a CIS Controls report and your logo on PDF reports.
 - Problems are ranked using CISA's list of flaws used in real attacks (KEV) and EPSS scores.
 - Every scan gets a grade from A to F and a score out of 100.
 - Scan results stay on the PC that ran the scan and are never sent to Wrenscan. Wrenscan never runs exploits and never tries passwords against devices.
-- Wrenscan checks when it scans. It is not antivirus; Microsoft Defender does that job.
+- Wrenscan checks when it scans. It is not antivirus; Microsoft Defender does that job. On paid plans, an optional scam-site blocker stops known scam, phishing and malware sites, and pop-up ads from known ad networks, on the devices pointed at it.
 - The installer and updates are digitally signed. Yearly plans can be refunded within 30 days of the first payment.
 
 ## Pages
